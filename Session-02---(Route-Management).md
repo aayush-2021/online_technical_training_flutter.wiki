@@ -21,10 +21,10 @@
      - Replaces the current route with a new one.
      - Example:
        
-      ` Navigator.pushReplacement(`
-         `context,`
-         `MaterialPageRoute(builder: (context) => SecondPage()),`
-       `);`
+      ` Navigator.pushReplacement(
+         context,
+         MaterialPageRoute(builder: (context) => SecondPage()),
+       );`
        
    -  pushAndRemoveUntil
      - Pushes a new route and removes all previous routes until a condition is met.
