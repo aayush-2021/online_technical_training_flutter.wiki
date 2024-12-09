@@ -7,10 +7,12 @@
      - Adds a new route onto the stack.
      - Example:
     
-      ` Navigator.push(
+      `
+ Navigator.push(
          context,
          MaterialPageRoute(builder: (context) => SecondPage()),
-       );`
+       );
+`
        
    -  pop
      - Removes the top route from the stack.
