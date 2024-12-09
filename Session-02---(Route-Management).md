@@ -7,26 +7,24 @@
      - Adds a new route onto the stack.
      - Example:
     
-      `
- Navigator.push(
+      `Navigator.push(
          context,
          MaterialPageRoute(builder: (context) => SecondPage()),
-       );
-`
+       );`
        
    -  pop
      - Removes the top route from the stack.
      - Example:
-             Navigator.pop(context);
+             `Navigator.pop(context);`
        
    -  pushReplacement
      - Replaces the current route with a new one.
      - Example:
        
-       Navigator.pushReplacement(
-         context,
-         MaterialPageRoute(builder: (context) => SecondPage()),
-       );
+      ` Navigator.pushReplacement(`
+         `context,`
+         `MaterialPageRoute(builder: (context) => SecondPage()),`
+       `);`
        
    -  pushAndRemoveUntil
      - Pushes a new route and removes all previous routes until a condition is met.
@@ -35,7 +33,7 @@
      - Pops routes until a specific condition is met.
      - Example:
  
-       Navigator.popUntil(context, ModalRoute.withName('/home'));
+       `Navigator.popUntil(context, ModalRoute.withName('/home'));`
       
 
 2. GoRouter 
